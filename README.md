@@ -230,11 +230,13 @@ Contributions are welcome! For major changes, please open an issue first.
 - 📖 **Texy syntax:** [texy.nette.org](https://texy.nette.org/cs/syntax)
 - 🎮 **Live demo:** [nks-hub.github.io/texy-ts-editor](https://nks-hub.github.io/texy-ts-editor/)
 
-[![GitHub stars](https://img.shields.io/github/stars/nks-hub/texy-ts-editor?style=social)](https://github.com/nks-hub/texy-ts-editor/stargazers)
-
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/texy-ts-editor&type=Date)](https://www.star-history.com/#nks-hub/texy-ts-editor&Date)
 
 ---
 
