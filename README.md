@@ -236,7 +236,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/texy-ts-editor&type=Date)](https://www.star-history.com/#nks-hub/texy-ts-editor&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/texy-ts-editor&type=Date)](https://www.star-history.com/?repos=nks-hub%2Ftexy-ts-editor&type=date)
 
 ---
 
